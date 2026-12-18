@@ -17,8 +17,8 @@ export function cleanFeed(raw){
  }
  return {schemaVersion:1,updatedAt:typeof raw.updatedAt==='string'?raw.updatedAt:'',jobs};
 }
-export function payLabel(j){if(j.payMinUsd==null&&j.payMaxUsd==null)return 'Pay not disclosed';if(j.payMinUsd==null)return 'Up to $'+j.payMaxUsd+'/hr';if(j.payMaxUsd==null)return '$'+j.payMinUsd+'+/hr';return '$'+j.payMinUsd+(j.payMaxUsd!==j.payMinUsd?'–'+j.payMaxUsd:'')+'/hr'}
-export function hoursLabel(j){if(j.hoursMin==null&&j.hoursMax==null)return 'Hours unconfirmed';if(j.hoursMin==null)return 'Up to '+j.hoursMax+' h/week';if(j.hoursMax==null)return j.hoursMin+'+ h/week';return j.hoursMin+(j.hoursMax!==j.hoursMin?'–'+j.hoursMax:'')+' h/week'}
+export function payLabel(j){if(typeof j.payDisplay==='string'&&j.payDisplay.trim())return j.payDisplay.slice(0,100);if(j.payMinUsd==null&&j.payMaxUsd==null)return 'Pay not disclosed';if(j.payMinUsd==null)return 'Up to $'+j.payMaxUsd+'/hr';if(j.payMaxUsd==null)return '$'+j.payMinUsd+'+/hr';return '$'+j.payMinUsd+(j.payMaxUsd!==j.payMinUsd?'–'+j.payMaxUsd:'')+'/hr'}
+export function hoursLabel(j){if(typeof j.hoursDisplay==='string'&&j.hoursDisplay.trim())return j.hoursDisplay.slice(0,100);if(j.hoursMin==null&&j.hoursMax==null)return 'Hours unconfirmed';if(j.hoursMin==null)return 'Up to '+j.hoursMax+' h/week';if(j.hoursMax==null)return j.hoursMin+'+ h/week';return j.hoursMin+(j.hoursMax!==j.hoursMin?'–'+j.hoursMax:'')+' h/week'}
 export function cleanTracker(raw){
  if(!raw||raw.version!==1||!raw.items||typeof raw.items!=='object'||Array.isArray(raw.items))throw Error('Invalid tracker backup.');
  const items=Object.create(null);
