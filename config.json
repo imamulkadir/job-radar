@@ -83,7 +83,12 @@
     "academic cheating",
     "on-site or hybrid",
     "unsafe requests or invasive personal data collection",
-    "speculative contests"
+    "speculative contests",
+    "minimum wallet balance or deposit to bid",
+    "add-funds or pay-to-unlock bidding gates",
+    "select-freelancers-only or invitation-only without confirmed access",
+    "paid bid credits or mandatory paid verification",
+    "application access not verified for free account"
   ],
   "sources": [
     "Freelancer.com",
@@ -137,5 +142,7 @@
   "allowFixedScopeProjects": true,
   "requireVerifiedOpenListings": true,
   "sourceRotation": "Every run, cover both technical and nontechnical job families and multiple provider types. Rotate less common sources, balance category coverage, and use official listings or permitted feeds/APIs. Do not treat platform membership as evidence of active paid work.",
-  "allowOneOffPaidResearchAndTesting": true
+  "allowOneOffPaidResearchAndTesting": true,
+  "requireZeroUpfrontApplication": true,
+  "applicationAccessPolicy": "STRICT ZERO-UPFRONT APPLICATION RULE (overrides other retention rules): only list opportunities that can be applied to or bid on from a standard free account without any wallet balance, minimum balance, deposit, add-funds requirement, paid bid credits, paid membership, mandatory paid verification, or invitation/select-freelancers-only gate. For Freelancer.com, a public logged-out page stating 'open for bidding', displaying a generic bid form, or showing payment verification is NOT evidence that a Bangladesh-based user with a $0 balance can bid; restrictions can be account/project-specific (https://www.freelancer.com/support/project/minimum-account-balance-requirement). Exclude any project with 'This project is open to select freelancers only', 'minimum balance', 'Add Funds', or other pay-to-unlock messaging. Require affirmative current evidence from an authorized zero-balance logged-in view or user-confirmed bid form access, without actually submitting a bid; otherwise omit the opportunity from the feed, not even as needs_confirmation. Do not try to bypass authentication, create an account, pay, or submit bids. Prefer direct employer applications and genuinely free application platforms. Recheck existing listings against this rule each run; don't retain unknown or blocked application-access listings; fewer results are acceptable. Record the evidence for free application access in eligibilityEvidence."
 }
