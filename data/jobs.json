@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T11:00:00+06:00",
+  "jobs": [
+    {
+      "id": "upwork-022125336258407617278",
+      "title": "Fractional Business Analyst / Microsoft 365 Automation Specialist",
+      "company": "Undisclosed Canadian investment dealer",
+      "source": "Upwork",
+      "category": "Business Analysis",
+      "url": "https://www.upwork.com/freelance-jobs/apply/Fractional-Business-Analyst-Microsoft-365-Automation-Specialist_~022125336258407617278/",
+      "eligibility": "needs_confirmation",
+      "availability": "unknown",
+      "eligibilityEvidence": "Public search index describes the role as worldwide and remote. Bangladesh contracting and current acceptance of applications have not been independently confirmed.",
+      "scheduleEvidence": "Part-time initial 90-day engagement. Exact weekly commitment and required meetings are undisclosed; confirm they fit outside primary work hours.",
+      "payMinUsd": null,
+      "payMaxUsd": null,
+      "hoursMin": null,
+      "hoursMax": null,
+      "score": 90,
+      "matchReason": "Strong overlap with technical business analysis, workflow mapping, process improvement and Microsoft 365 automation. Financial-sector conflict-of-interest and availability require review.",
+      "summary": "Translate business process requirements into practical Microsoft 365 workflows and smaller automation prototypes.",
+      "postedAt": "",
+      "verifiedAt": "2026-12-18",
+      "effort": "Medium — tailored proposal, process automation examples, clarify availability.",
+      "pitch": "I combine technical business analysis and hands-on process automation. I can map existing workflows, turn requirements into actionable technical designs, and prototype practical Microsoft 365 solutions. I would be interested in discussing the expected weekly commitment and asynchronous collaboration."
+    },
+    {
+      "id": "upwork-022130770124164821537",
+      "title": "Workflow Maintenance Support (Part-time)",
+      "company": "Undisclosed architecture and engineering consulting firm",
+      "source": "Upwork",
+      "category": "Automation",
+      "url": "https://www.upwork.com/freelance-jobs/apply/Workflow-Maintenance-Support-Part-time_~022130770124164821537/",
+      "eligibility": "needs_confirmation",
+      "availability": "unknown",
+      "eligibilityEvidence": "Public search index describes this opportunity as worldwide. Current acceptance and Bangladesh contracting need verification.",
+      "scheduleEvidence": "Listing describes roughly 5–8 hours/week with occasional spikes and a preference for Eastern Time business-hours responsiveness. Confirm response expectations; they may conflict with other commitments.",
+      "payMinUsd": null,
+      "payMaxUsd": null,
+      "hoursMin": 5,
+      "hoursMax": 8,
+      "score": 74,
+      "matchReason": "Strong automation troubleshooting overlap; SharePoint and Azure Functions maintenance experience and Eastern Time requirements must be checked before applying.",
+      "summary": "Maintain existing Power Automate workflows and integrations; troubleshoot failures and document changes.",
+      "postedAt": "",
+      "verifiedAt": "2026-12-18",
+      "effort": "Medium — examples of maintenance and troubleshooting requested.",
+      "pitch": "I have a technical business analysis and workflow automation background, including investigating and documenting integration issues. I would like to clarify the scope of Azure and SharePoint support and the expected response times before proposing a maintenance arrangement."
+    }
+  ]
+}

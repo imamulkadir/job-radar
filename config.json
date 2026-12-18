@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "location": "Bangladesh",
+  "timezone": "Asia/Dhaka",
+  "targetHoursPerWeek": [5, 15],
+  "targetHourlyRateUsd": [10, 30],
+  "allowHigherRates": true,
+  "roleKeywords": ["Fractional Business Analyst", "Technical Business Analyst", "Business Systems Analyst", "Business Process Automation", "Power Automate", "Excel Office Scripts", "Python Automation", "API Integration", "QA / API Testing", "Technical Documentation", "n8n", "React", "Next.js"],
+  "remoteOnly": true,
+  "preferAsynchronous": true,
+  "exclude": ["full-time", "unpaid", "commission-only", "recruitment fees", "location-restricted"],
+  "sources": ["Upwork", "LinkedIn", "Himalayas", "Contra", "Wellfound", "We Work Remotely", "Remote OK", "official company career pages"]
+}
