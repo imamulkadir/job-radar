@@ -32,11 +32,14 @@ export function filterJobs(jobs,tracker,f){
   if(f.tab==='all'&&stage==='dismissed')return false;
   if(f.tab!=='all'&&stage!==f.tab)return false;
   if(!f.closed&&j.availability==='closed'&&f.tab==='all')return false;
-  if(q&&![j.title,j.company,j.source,j.category,j.summary,j.matchReason,j.eligibilityEvidence].join(' ').toLowerCase().includes(q))return false;
+  if(q&&![j.title,j.company,j.source,j.category,j.summary,j.matchReason,j.eligibilityEvidence,j.location,j.area].join(' ').toLowerCase().includes(q))return false;
   if(f.category&&j.category!==f.category||f.source&&j.source!==f.source||f.eligibility&&j.eligibility!==f.eligibility)return false;
-  if(f.pay&&(j.payMinUsd==null||j.payMinUsd<Number(f.pay)))return false;
-  if(f.hours&&(j.hoursMax==null||j.hoursMax>Number(f.hours)))return false;
+  if(f.area&&j.area!==f.area)return false;
+  const minPay=f.local?j.salaryMinBdt:j.payMinUsd;
+  const maxCommitment=f.local?j.commuteBandKm:j.hoursMax;
+  if(f.pay&&(minPay==null||minPay<Number(f.pay)))return false;
+  if(f.hours&&(maxCommitment==null||maxCommitment>Number(f.hours)))return false;
   return true;
  });
- return result.sort((a,b)=>f.sort==='pay'?(b.payMinUsd??-1)-(a.payMinUsd??-1)||b.score-a.score:f.sort==='newest'?(Date.parse(b.postedAt)||0)-(Date.parse(a.postedAt)||0)||b.score-a.score:b.score-a.score||a.title.localeCompare(b.title));
+ return result.sort((a,b)=>f.sort==='distance'?(a.commuteBandKm??Infinity)-(b.commuteBandKm??Infinity)||b.score-a.score:f.sort==='deadline'?(Date.parse(a.deadlineAt)||Infinity)-(Date.parse(b.deadlineAt)||Infinity)||b.score-a.score:f.sort==='pay'?((f.local?b.salaryMinBdt:b.payMinUsd)??-1)-((f.local?a.salaryMinBdt:a.payMinUsd)??-1)||b.score-a.score:f.sort==='newest'?(Date.parse(b.postedAt)||0)-(Date.parse(a.postedAt)||0)||b.score-a.score:b.score-a.score||a.title.localeCompare(b.title));
 }

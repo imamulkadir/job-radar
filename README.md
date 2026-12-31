@@ -1,6 +1,11 @@
-# Remote Job Radar
+# Job Radar
 
-A lightweight, account-independent dashboard for remote secondary jobs. Plain HTML, CSS and JavaScript. No frameworks, build pipeline, external API keys, database, browser extension, or ChatGPT API billing.
+A lightweight, account-independent dashboard with two isolated job search profiles: remote secondary work and local accounting/finance vacancies. Plain HTML, CSS and JavaScript. No frameworks, build pipeline, external API keys, database, browser extension, or ChatGPT API billing.
+
+## Profiles
+
+- Profile 1 (default): existing `data/jobs.json` and `config.json`; original browser tracker key is preserved.
+- Profile 2: `data/jobs-profile2.json` and `config.profile2.json`; a separate browser tracker key, monthly BDT salary and verified commute bands. Use `?profile=2` to open it directly. Each profile has separate export/import and rejects a feed or tracker from the other profile. No applicant names, CVs or private home pins are committed. Publicly visible distance bands are conservative ceilings, not exact distances.
 
 ## What's included
 

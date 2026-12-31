@@ -1,3 +1,2 @@
-import {readFileSync} from 'node:fs';import {cleanFeed} from '../js/model.mjs';
-const feed=cleanFeed(JSON.parse(readFileSync(new URL('../data/jobs.json',import.meta.url),'utf8')));
-console.log('Valid feed:',feed.jobs.length,'jobs');
+import {readFileSync} from 'node:fs';import {cleanProfileFeed,profiles} from '../js/profiles.mjs';
+for(const p of Object.values(profiles)){const feed=cleanProfileFeed(JSON.parse(readFileSync(new URL('../'+p.feedPath,import.meta.url),'utf8')),p);console.log('Valid '+p.name+':',feed.jobs.length,'jobs')}

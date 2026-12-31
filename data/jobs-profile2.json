@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "feedKind": "local-accounting",
+  "updatedAt": "2026-12-31T16:52:33.463Z",
+  "jobs": [
+    {
+      "id": "bdjobs-1566811",
+      "title": "Accountant - Accounts & Finance",
+      "company": "Bahire Poralekha (BAPO)",
+      "source": "Bdjobs",
+      "category": "Accounts & Finance",
+      "url": "https://bdjobs.com/h/details/1566811?ln=1",
+      "eligibility": "verified",
+      "availability": "open",
+      "eligibilityEvidence": "31 Dec 2026: original live Bdjobs employer-posted listing inspected with active Apply Now button, two vacancies, explicit Gulshan-Badda Link Road office and 13 Jan 2027 deadline. Standard free jobseeker account and free CV submission described at https://mybdjobs.bdjobs.com/createaccount.asp and https://www.bdjobs.com/tos.asp . Employer's own site at https://www.bahireporalekha.com/about_us/ describes its education-consultancy business; posting specifies the new flagship office. No application made. Confirm final office and qualifications before accepting.",
+      "scheduleEvidence": "Full-time work at office; actual working days and hours unspecified. Confirm the schedule and any overtime or off-site duties.",
+      "payMinUsd": null,
+      "payMaxUsd": null,
+      "payDisplay": "Negotiable monthly salary",
+      "hoursMin": null,
+      "hoursMax": null,
+      "hoursDisplay": "Full-time · On-site",
+      "salaryMinBdt": null,
+      "salaryMaxBdt": null,
+      "location": "Homestead Gulshan Link Tower, TA-99, Gulshan-Badda Link Road, Dhaka 1212, Bangladesh",
+      "area": "Gulshan–Badda Link Road",
+      "employmentType": "Full-time · On-site",
+      "commuteBandKm": 8,
+      "roundTripBandKm": 16,
+      "commuteEvidence": "31 Dec 2026: matched the exact office building named in the original vacancy to the Google Maps pin for a tenant at TA-99 (independently corroborated by https://mke.com.bd/showrooms/dhaka-city/badda-link-road-showroom). Both directions were calculated using driving-road routing from the private reference point and each was below 8 km. Round-trip ceiling is a conservative distance band, not an exact distance or traffic estimate. Confirm the final workplace and route before accepting.",
+      "score": 91,
+      "matchReason": "Strong overlap with general ledger, bookkeeping, bank reconciliation, payable/receivable accounts, payroll, VAT and tax, financial reporting, Excel and accounting software. The listing accepts a BBA in Finance and states one to four years of experience, with professional credentials preferred rather than essential. International-payment coordination and industry experience should be checked.",
+      "summary": "Handle daily accounting, student payment records, partner settlements, bank reconciliation, payroll, compliance and financial statements. Full-time accounting position with two vacancies. Salary negotiable; no advertised amount. International transaction familiarity is requested.",
+      "effort": "Apply on Bdjobs using a standard free jobseeker account with an updated CV. A practical assessment may be requested. No payment should be made to apply.",
+      "pitch": "Emphasize relevant bookkeeping, bank reconciliation, reporting, accounts payable/receivable, VAT and tax, payroll support and accounting software experience, using actual examples only. If relevant, discuss willingness to learn the employer's international payment workflows.",
+      "postedAt": "2026-12-14",
+      "verifiedAt": "2026-12-31",
+      "deadlineAt": "2027-01-13"
+    }
+  ]
+}
