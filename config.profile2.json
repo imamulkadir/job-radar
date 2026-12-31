@@ -57,8 +57,11 @@
   "sources": [
     "Bdjobs",
     "LinkedIn Jobs",
+    "Public LinkedIn employer or recruiter hiring posts",
+    "Public Facebook accounting/finance and Dhaka neighborhood job-posting groups or verified employer pages (where permitted)",
     "EZ Jobs Bangla",
     "ATB Jobs",
+    "NextJobz",
     "Official employer career pages",
     "Verified employer job posts",
     "Reputable local job portals (discover only; verify original posting)"
@@ -76,5 +79,6 @@
     "mandatory relocation or travel beyond limit",
     "mandatory professional certifications or education not met"
   ],
-  "privacy": "Use only public employer/job facts in repository. Never publish a CV, applicant names/contact/reference data, exact home address, home pin, origin coordinates, route shapes, or exact route distances. Private routing uses the user-supplied origin. Publish only coarse bands (up to 3, 5, 8 or 10 km each way; doubled conservative round-trip ceiling)."
+  "privacy": "Use only public employer/job facts in repository. Never publish a CV, applicant names/contact/reference data, exact home address, home pin, origin coordinates, route shapes, or exact route distances. Private routing uses the user-supplied origin. Publish only coarse bands (up to 3, 5, 8 or 10 km each way; doubled conservative round-trip ceiling).",
+  "socialSourcePolicy": "Search public Facebook job groups and LinkedIn posts in English and Bengali, subject to platform access restrictions. Treat social posts as leads until original open vacancy, legitimate employer, zero-fee application, actual office location and both road journeys are verified. No joining groups, sign-in bypass, messaging, private group/member data, or inaccessible posts."
 }
